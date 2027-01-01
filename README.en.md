@@ -64,7 +64,8 @@ Keyboard + mouse ── 2.4G receiver ── OTG ──► Phone (Mauselin)
 
 ## Install
 
-1. Download `Mauselin-2.2.apk` from **Releases** (or build it, see below)
+1. Download [Mauselin-2.2.apk](https://github.com/CalebDicta/Mauselin/releases/download/v2.2/Mauselin-2.2.apk)
+   from the v2.2 Release (or build it, see below)
    and install it on the phone.
 2. Install Shizuku and start it (wireless debugging or USB cable).
 3. Open Mauselin and tap **"Authorize Mauselin in Shizuku"** if asked;
