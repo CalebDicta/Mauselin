@@ -67,7 +67,8 @@ Teclado + mouse ── receptor 2.4G ── OTG ──► Teléfono (Mauselin)
 ## Instalación
 
 1. Descarga [Mauselin-2.2.apk](https://github.com/CalebDicta/Mauselin/releases/download/v2.2/Mauselin-2.2.apk)
-   desde la Release v2.2 (o compílalo, ver abajo) e instálalo en el teléfono.
+   desde la Release v2.2 (si aún no está creada, ver [DESCARGA.md](DESCARGA.md);
+o compílalo, ver abajo) e instálalo en el teléfono.
 2. Instala Shizuku y arráncalo (depuración inalámbrica o cable USB).
 3. Abre Mauselin y toca **«Autorizar Mauselin en Shizuku»** si te lo pide;
    acepta en el diálogo de Shizuku.
