@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mauselin</string>
+    <string name="a11y_description">Reenvía las teclas de tu teclado físico a tu tableta por Bluetooth, con el puente activo y la tableta conectada las reenvía y no actúan en el teléfono; sin destino solo cuenta teclas para diagnóstico. No lee el contenido de tu pantalla.</string>
+</resources>

@@ -1,0 +1,21 @@
+# Firma: NUNCA subir llaves ni claves
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+keystore.properties
+local.properties
+.env
+
+# Compilación
+build/
+*.idsig
+*.apk
+!release/*.apk
+
+# Sistema / editores
+.DS_Store
+.idea/
+*.iml
+.vscode/

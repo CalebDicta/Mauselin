@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Genérico a propósito: muchos teclados/mouse declaran deviceClass=0
+     y la clase HID (3) va por interfaz, así que un filtro solo con
+     class="3" nunca casa y Android no avisa al conectar. El primer
+     elemento sin atributos casa con cualquier dispositivo USB; la app
+     filtra HID al enumerar y muestra el resto como diagnóstico. -->
+<resources>
+    <usb-device />
+    <usb-device class="3" />
+    <usb-device class="9" />
+</resources>
